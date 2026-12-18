@@ -1,5 +1,7 @@
 # WasteLess AI
 
+Built by [Angel Cruz](https://angelcruzgtur.com) at NVIDIA GTC 2026 · [Project page](https://angelcruzgtur.com/project/wasteless-ai/)
+
 An AI-powered food redistribution platform that connects restaurants with surplus food to shelters in need. Built with Next.js, Supabase, Leaflet maps, and NVIDIA's Mistral Nemotron AI model.
 
 ## Features
@@ -39,8 +41,8 @@ An AI-powered food redistribution platform that connects restaurants with surplu
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/wasteless-ai.git
-   cd wasteless-ai
+   git clone https://github.com/AngelCruzGtur/WasteLess-AI.git
+   cd WasteLess-AI
    ```
 
 2. **Install dependencies**
@@ -161,3 +163,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [NVIDIA](https://build.nvidia.com/) for AI capabilities
 - [Supabase](https://supabase.com/) for backend infrastructure
 - [shadcn/ui](https://ui.shadcn.com/) for beautiful components
+
+## Author
+
+Made by **Angel Cruz**, computer science student at San José State University and software team member on Spartan Racing (SJSU Formula SAE).
+
+[Portfolio](https://angelcruzgtur.com) · [LinkedIn](https://www.linkedin.com/in/angel-cruz-gtur/) · [GitHub](https://github.com/AngelCruzGtur)
